@@ -20,7 +20,6 @@ name: Packages-TUR-Redroid
 on:
   push:
     branches:
-    - master
     - dev
     - 'dev/**'
     paths:

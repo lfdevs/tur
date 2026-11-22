@@ -19,7 +19,6 @@ name: Packages-tur-continuous
 on:
   push:
     branches:
-    - master
     - dev
     - 'dev/**'
     paths:

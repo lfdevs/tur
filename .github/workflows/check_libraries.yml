@@ -17,9 +17,6 @@
 name: Check-Libraries-TUR
 
 on:
-  schedule:
-    # Run daily at 02:30 UTC (offset from package_updates and dists auto-build).
-    - cron: "30 2 * * *"
   workflow_dispatch:
     inputs:
       arches:
